@@ -14,10 +14,10 @@ export function Stories() {
         aria-hidden="true"
       >
         <path className="fill-orange" d="M0 0H1440V30C1000 -20 560 150 0 74Z" />
-        <path className="fill-navy" d="M0 0H1440V14C1000 -36 560 132 0 56Z" />
+        <path fill="#fff" d="M0 0H1440V14C1000 -36 560 132 0 56Z" />
       </svg>
       <div className="shell">
-        <SectionHeading title="Patient Stories" intro="Shared only with the permission of our patients and their families" />
+        <SectionHeading title="Patient Stories & Reviews" intro="Shared only with the permission of our patients and their families" />
 
         {stories.length > 0 && (
           <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

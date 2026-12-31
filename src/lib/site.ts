@@ -26,6 +26,7 @@ export const site = {
   street: "Opposite Bahar Cafe, R.S. Road",
   city: "Kadapa",
   region: "Andhra Pradesh",
+  instagram: "https://www.instagram.com/arise_rehabilitation_kadapa/",
   days: "Monday – Sunday",
   hours: "10:00 AM – 10:00 PM",
   maps:
@@ -45,10 +46,11 @@ export const whatsapp = (text: string) =>
 
 export const nav = [
   { id: "home", label: "Home" },
-  { id: "about", label: "About" },
   { id: "services", label: "Services" },
+  { id: "about", label: "About" },
   { id: "team", label: "Our Team" },
   { id: "facilities", label: "Facilities" },
+  { id: "reels", label: "Reels" },
   { id: "stories", label: "Patient Stories" },
   { id: "contact", label: "Contact" },
 ];

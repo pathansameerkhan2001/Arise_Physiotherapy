@@ -6,7 +6,7 @@ export function Team() {
   return (
     <section id="team" className="bg-mist py-16 lg:py-24">
       <div className="shell">
-        <SectionHeading title="Our Team" intro="The physiotherapists you will meet at ARISE" />
+        <SectionHeading title="Meet Our Team" intro="The physiotherapists you will meet at ARISE" />
         <ul className="mt-10 grid gap-7 md:grid-cols-2 lg:mt-14 lg:gap-10">
           {team.map(({ name, role, photo }, index) => (
             <li key={name} className={`reveal ${index % 2 ? "lg:mt-20" : "lg:mb-20"}`}>

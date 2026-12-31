@@ -28,7 +28,7 @@ export function Facilities() {
         aria-hidden="true"
       >
         <path className="fill-orange" d="M0 0H1440V20C1100 130 520 140 0 34Z" />
-        <path fill="#fff" d="M0 0H1440V0C1100 108 520 116 0 14Z" />
+        <path className="fill-mist" d="M0 0H1440V0C1100 108 520 116 0 14Z" />
       </svg>
       <div className="shell">
         <SectionHeading light title="Our Facilities" intro="The rooms and equipment at our Kadapa center. Select a photo to enlarge it." />

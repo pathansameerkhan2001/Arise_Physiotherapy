@@ -49,7 +49,7 @@ export function Header() {
         </a>
 
         <nav aria-label="Main" className="ml-auto hidden nav:block">
-          <ul className="flex gap-6">
+          <ul className="flex gap-4 min-[92rem]:gap-6">
             {nav.map(({ id, label }) => (
               <li key={id}>
                 <a

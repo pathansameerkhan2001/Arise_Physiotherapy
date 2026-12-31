@@ -1,5 +1,6 @@
 import Image from "next/image";
 import entrance from "@/images/entrance.jpg";
+import branding from "@/images/reception-branding.jpg";
 import signboard from "@/images/signboard.jpg";
 import { site } from "@/lib/site";
 import { Icon } from "./Icon";
@@ -21,25 +22,43 @@ export function About() {
   return (
     <section id="about" className="overflow-hidden py-16 lg:py-28">
       <div className="shell grid items-center gap-14 lg:grid-cols-[1.05fr_1fr] lg:gap-20">
-        <div className="reveal relative pb-14 lg:pb-20">
-          <div className="absolute top-8 bottom-0 -left-[50vw] w-[calc(50vw+62%)] rounded-r-[8rem] bg-orange" aria-hidden="true" />
-          <div className="relative ml-auto aspect-[5/6] w-[88%] overflow-hidden rounded-[2rem] rounded-tl-[8rem]">
-            <Image
-              src={entrance}
-              alt="The entrance to ARISE, with plants on both sides of the door"
-              fill
-              placeholder="blur"
-              sizes="(min-width: 64rem) 44vw, 88vw"
-              className="object-cover object-[50%_25%]"
-            />
-          </div>
+        <div className="reveal relative py-8">
+          <div className="absolute inset-y-0 -left-[50vw] w-[calc(50vw+58%)] rounded-r-[8rem] bg-orange" aria-hidden="true" />
           <Image
-            src={signboard}
-            alt="Illuminated signboard reading ARISE Physiotherapy & Child Development Center"
+            src={branding}
+            alt="ARISE-branded reception with a curved marble and wood desk and the illuminated ARISE logo"
             placeholder="blur"
-            sizes="(min-width: 64rem) 36vw, 76vw"
-            className="absolute bottom-0 left-0 h-auto w-[76%] rounded-2xl border-[6px] border-white shadow-xl"
+            quality={85}
+            sizes="(min-width: 64rem) 48vw, 100vw"
+            className="relative h-auto w-full rounded-[2rem] rounded-tl-[6rem] shadow-xl"
           />
+          <div className="relative mt-4 grid grid-cols-[1.7fr_1fr] gap-4">
+            <div className="flex flex-col gap-4">
+              <Image
+                src={signboard}
+                alt="Illuminated signboard reading ARISE Physiotherapy & Child Development Center"
+                placeholder="blur"
+                sizes="(min-width: 64rem) 30vw, 62vw"
+                className="h-auto w-full rounded-2xl"
+              />
+              <figure className="flex flex-1 flex-col justify-center rounded-2xl rounded-bl-[4rem] bg-navy p-5 pl-8 text-white sm:p-8 sm:pl-12">
+                <blockquote className="display text-xl leading-tight sm:text-3xl">
+                  “We move the bone, you heal the body.”
+                </blockquote>
+                <figcaption className="mt-3 text-white/85">Framed on the wall of our clinic</figcaption>
+              </figure>
+            </div>
+            <div className="relative min-h-56 overflow-hidden rounded-2xl rounded-br-[4rem] sm:min-h-72">
+              <Image
+                src={entrance}
+                alt="The entrance to ARISE, with plants on both sides of the door"
+                fill
+                placeholder="blur"
+                sizes="(min-width: 64rem) 18vw, 36vw"
+                className="object-cover object-[50%_40%]"
+              />
+            </div>
+          </div>
         </div>
 
         <div className="reveal">
@@ -59,12 +78,6 @@ export function About() {
               </li>
             ))}
           </ul>
-          <figure className="mt-10 rounded-3xl rounded-bl-none bg-navy p-7 text-white">
-            <blockquote className="display text-2xl leading-tight sm:text-3xl">
-              “We move the bone, you heal the body.”
-            </blockquote>
-            <figcaption className="mt-3 text-white/85">Framed on the wall of our clinic</figcaption>
-          </figure>
         </div>
       </div>
     </section>

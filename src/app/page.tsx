@@ -1,9 +1,11 @@
 import { About } from "@/components/About";
+import { Booking } from "@/components/Booking";
 import { Contact } from "@/components/Contact";
 import { Facilities } from "@/components/Facilities";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
+import { Reels } from "@/components/Reels";
 import { Services } from "@/components/Services";
 import { Stories } from "@/components/Stories";
 import { Team } from "@/components/Team";
@@ -17,6 +19,7 @@ const structuredData = {
   description: site.description,
   url: site.url,
   image: `${site.url}/opengraph-image.jpg`,
+  sameAs: [site.instagram],
   telephone: "+918639791191",
   address: {
     "@type": "PostalAddress",
@@ -47,10 +50,12 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Services />
-        <Team />
         <About />
+        <Team />
         <Facilities />
+        <Reels />
         <Stories />
+        <Booking />
         <Contact />
       </main>
       <Footer />
