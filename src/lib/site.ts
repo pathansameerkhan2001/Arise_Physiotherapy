@@ -115,8 +115,8 @@ export const services: Service[] = [
 ];
 
 export const team: { name: string; role: string; photo: Photo }[] = [
-  { name: "Dr. Sunil", role: "Physiotherapist", photo: { src: drSunil, alt: "Dr. Sunil, Physiotherapist at ARISE" } },
-  { name: "Dr. Keerthi", role: "Physiotherapist", photo: { src: drKeerthi, alt: "Dr. Keerthi, Physiotherapist at ARISE" } },
+  { name: "Dr. Sunil", role: "Physiotherapist", photo: { src: drSunil, alt: "Dr. Sunil, Physiotherapist at ARISE", position: "53% 50%" } },
+  { name: "Dr. Keerthi", role: "Physiotherapist", photo: { src: drKeerthi, alt: "Dr. Keerthi, Physiotherapist at ARISE", position: "49% 50%" } },
 ];
 
 export type GalleryItem = Photo & { title: string; shape: "large" | "tall" | "small" };
