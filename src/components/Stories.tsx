@@ -6,16 +6,7 @@ import { SectionHeading } from "./SectionHeading";
 
 export function Stories() {
   return (
-    <section id="stories" className="relative bg-mist pt-24 pb-16 lg:pt-36 lg:pb-24">
-      <svg
-        viewBox="0 0 1440 120"
-        preserveAspectRatio="none"
-        className="absolute inset-x-0 -top-px h-12 w-full lg:h-24"
-        aria-hidden="true"
-      >
-        <path className="fill-orange" d="M0 0H1440V30C1000 -20 560 150 0 74Z" />
-        <path fill="#fff" d="M0 0H1440V14C1000 -36 560 132 0 56Z" />
-      </svg>
+    <section id="stories" className="bg-mist py-16 lg:py-24">
       <div className="shell">
         <SectionHeading title="Patient Stories & Reviews" intro="Shared only with the permission of our patients and their families" />
 

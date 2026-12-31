@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "reels:sync": "node --env-file-if-exists=.env.local scripts/sync-reels.mjs"
+    "instagram:sync": "node --env-file-if-exists=.env.local scripts/sync-instagram.mjs"
   },
   "dependencies": {
     "next": "^16.5.3",

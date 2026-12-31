@@ -37,7 +37,7 @@ export function Contact() {
             Get directions
           </a>
           <a href={site.instagram} target="_blank" rel="noopener" className={outline}>
-            <Icon name="reel" />
+            <Icon name="instagram" />
             Instagram
           </a>
         </div>

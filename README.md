@@ -23,12 +23,12 @@ On Vercel the production domain is used automatically if it is not set.
 Patient stories are empty until real ones are supplied. Add an entry to `stories`
 only after getting written permission; the section shows the cards automatically.
 
-## Instagram reels
+## Instagram feed (Life at ARISE)
 
-The carousel shows every entry in `src/data/reels.json`, in that order. While the file is
-an empty list (`[]`), the section shows Instagram's own profile embed instead.
+The section shows every entry in `src/data/instagram.json`, in that order. While `posts` is
+empty it shows Instagram's official profile embed, which only includes the latest few posts.
 
-### Add every reel automatically (recommended)
+### Add every post and reel automatically (recommended)
 
 Instagram blocks scraping, so this uses its official API and needs the account owner once:
 
@@ -38,20 +38,21 @@ Instagram blocks scraping, so this uses its official API and needs the account o
 3. Add the ARISE account there and press **Generate token**. It needs the
    `instagram_business_basic` permission.
 4. Put the token in `.env.local` as `INSTAGRAM_ACCESS_TOKEN=...`
-5. Run `npm run reels:sync`, then commit `src/data/reels.json` and `public/reels/` and deploy.
+5. Run `npm run instagram:sync`, then commit `src/data/instagram.json` and `public/instagram/` and deploy.
 
-Run step 5 again whenever new reels are posted. The token lasts 60 days; generate a new one after that.
-Titles you edit by hand are kept.
+Run step 5 again whenever something new is posted; it also updates the follower and post counts.
+The token lasts 60 days; generate a new one after that. Titles you edit by hand are kept.
 
-### Add a reel by hand
+### Add a post or reel by hand
 
-Save its cover in `public/reels/` and add an entry (`thumbnail` and `title` are optional):
+Save its image in `public/instagram/` and add an entry to `posts` (`video` and `title` are optional):
 
 ```json
 {
   "id": "SHORTCODE",
   "url": "https://www.instagram.com/reel/SHORTCODE/",
-  "thumbnail": "/reels/SHORTCODE.jpg",
+  "video": true,
+  "thumbnail": "/instagram/SHORTCODE.jpg",
   "title": "Short description"
 }
 ```

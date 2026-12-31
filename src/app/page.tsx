@@ -5,7 +5,7 @@ import { Facilities } from "@/components/Facilities";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
-import { Reels } from "@/components/Reels";
+import { LifeAtArise } from "@/components/LifeAtArise";
 import { Services } from "@/components/Services";
 import { Stories } from "@/components/Stories";
 import { Team } from "@/components/Team";
@@ -53,7 +53,7 @@ export default function Home() {
         <About />
         <Team />
         <Facilities />
-        <Reels />
+        <LifeAtArise />
         <Stories />
         <Booking />
         <Contact />

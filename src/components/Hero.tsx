@@ -1,4 +1,5 @@
 import Image from "next/image";
+import branding from "@/images/reception-branding.jpg";
 import reception from "@/images/reception.jpg";
 import { site } from "@/lib/site";
 import { Icon } from "./Icon";
@@ -43,20 +44,20 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="relative h-[82vw] max-h-[36rem] lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:max-h-none lg:w-[60%]">
+      <div className="relative h-[88vw] max-h-[40rem] lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:max-h-none lg:w-[60%]">
         <Image
-          src={reception}
-          alt="The reception at ARISE Physiotherapy & Child Development Center, Kadapa"
+          src={branding}
+          alt="ARISE reception with the illuminated logo above a curved wooden desk, and the therapy area behind glass"
           fill
           preload
           quality={85}
           sizes="(min-width: 64rem) 60vw, 100vw"
-          className="object-cover object-[50%_52%]"
+          className="object-cover object-[20%_0%] lg:object-[20%_25%]"
         />
         <svg
           viewBox="0 0 400 60"
           preserveAspectRatio="none"
-          className="absolute inset-x-0 -top-px h-[15vw] w-full lg:hidden"
+          className="absolute inset-x-0 -top-px h-[10vw] w-full lg:hidden"
           aria-hidden="true"
         >
           <path className="fill-orange" d="M0 0H400V12C300 66 150 66 0 24Z" />
@@ -73,6 +74,15 @@ export function Hero() {
         <path className="fill-orange" d="M200 0C190 90 120 150 0 180H200Z" />
         <path fill="#fff" d="M200 74C170 130 110 168 0 180H200Z" />
       </svg>
+
+      <Image
+        src={reception}
+        alt="ARISE entrance with a wooden reception desk, glass door and green wall panels"
+        loading="eager"
+        quality={85}
+        sizes="(min-width: 64rem) 208px, 27vw"
+        className="hero-in absolute right-4 bottom-4 z-20 h-auto w-[27vw] max-w-52 rounded-2xl rounded-tl-[2.5rem] border-4 border-white shadow-2xl lg:right-8 lg:bottom-8 lg:w-[12vw]"
+      />
     </section>
   );
 }

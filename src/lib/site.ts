@@ -50,7 +50,7 @@ export const nav = [
   { id: "about", label: "About" },
   { id: "team", label: "Our Team" },
   { id: "facilities", label: "Facilities" },
-  { id: "reels", label: "Reels" },
+  { id: "life-at-arise", label: "Reels" },
   { id: "stories", label: "Patient Stories" },
   { id: "contact", label: "Contact" },
 ];
